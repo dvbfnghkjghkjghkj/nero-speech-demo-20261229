@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="ru">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light">
+<title>Елена · Техника речи — демонстрационный прототип</title>
+<style>
+:root{--paper:#f8f6f0;--ink:#252722;--muted:#585b52;--accent:#426346;--light:#e7eddf;--line:#c8c8bc;--white:#fffdf9;--serif:Georgia,'Times New Roman',serif;--sans:system-ui,-apple-system,'Segoe UI',sans-serif}*{box-sizing:border-box}html{scroll-behavior:smooth;scroll-padding-top:1rem}body{margin:0;background:var(--paper);color:var(--ink);font:16px/1.6 var(--sans)}a{color:inherit}button,input{font:inherit}button,a,input,summary{touch-action:manipulation}button:focus-visible,a:focus-visible,input:focus-visible,summary:focus-visible{outline:3px solid var(--accent);outline-offset:4px}button:disabled{cursor:not-allowed;background:#d9dad2;color:#55574e}.wrap{max-width:1180px;margin:0 auto;padding:0 40px}.eyebrow{font-size:.77rem;letter-spacing:.13em;text-transform:uppercase;font-weight:650;color:var(--accent)}.topline{background:var(--accent);color:white;text-align:center;padding:8px 18px;font-size:.75rem;letter-spacing:.05em}.site-header{display:flex;align-items:center;justify-content:space-between;gap:32px;padding:24px 0;border-bottom:1px solid var(--line)}.signature{font-family:var(--serif);font-size:clamp(1.25rem,3vw,1.5rem);text-decoration:none;font-weight:bold}.signature span{font:normal .72rem/1.2 var(--sans);color:var(--muted);display:block;margin-top:3px;letter-spacing:.07em;text-transform:uppercase}.nav{display:flex;align-items:center;gap:24px;font-size:.9rem}.nav a{text-decoration:none;min-height:44px;display:inline-flex;align-items:center}.nav a:hover{text-decoration:underline}.nav .nav-cta{border-bottom:1px solid var(--accent);color:var(--accent);font-weight:650}.hero{display:grid;grid-template-columns:1.15fr .85fr;gap:58px;align-items:center;padding:72px 0 76px;border-bottom:1px solid var(--line)}h1,h2,h3,p{margin:0}h1,h2{font-family:var(--serif);font-weight:normal;line-height:1.08;letter-spacing:-.035em}h1{font-size:clamp(3.2rem,6.3vw,5.75rem);max-width:760px;margin:18px 0 24px}h1 em{color:var(--accent);font-weight:normal}.lede{font-size:clamp(1rem,1.5vw,1.18rem);max-width:34rem;color:var(--muted);margin-bottom:28px}.cta{display:inline-flex;align-items:center;justify-content:center;gap:22px;text-decoration:none;background:var(--accent);color:white;border:0;border-radius:4px;padding:14px 22px;min-height:52px;font-weight:650;cursor:pointer}.cta:hover:not(:disabled){background:#2e5033}.hero-note{font-size:.76rem;color:var(--muted);margin-top:12px}.editorial{position:relative;isolation:isolate;min-height:344px;display:flex;flex-direction:column;justify-content:space-between;padding:27px 28px;background:var(--light);border:1px solid #d2dacf;overflow:hidden}.editorial .number{font-size:1.05rem;letter-spacing:.12em;color:var(--accent)}.editorial .word{font:normal clamp(3.3rem,7.3vw,7.2rem)/1 var(--serif);letter-spacing:-.08em;color:var(--accent);position:relative;z-index:2;white-space:nowrap;margin:26px 0 30px}.editorial .soundwave{height:60px;display:flex;gap:5px;align-items:center;opacity:.72}.soundwave i{display:block;width:2px;height:var(--h);background:var(--accent);border-radius:8px}.editorial-footer{display:flex;justify-content:space-between;gap:20px;align-items:end;border-top:1px solid #aebfa8;padding-top:13px;font-size:.78rem;color:var(--accent)}.editorial-footer strong{font-family:var(--serif);font-size:1.2rem;line-height:1.15;font-weight:normal}section{padding:65px 0}.section-intro{display:flex;align-items:end;justify-content:space-between;gap:36px;margin-bottom:32px}.section-intro h2{font-size:clamp(2.2rem,4.2vw,3.8rem);margin-top:9px}.section-intro p{max-width:32rem;color:var(--muted);font-size:.95rem}.topics{display:grid;grid-template-columns:repeat(3,1fr);border-top:1px solid var(--line);border-bottom:1px solid var(--line)}.topic{padding:25px 24px 28px;min-height:166px}.topic+.topic{border-left:1px solid var(--line)}.topic:first-child{padding-left:0}.topic:last-child{padding-right:0}.topic .num{font-family:var(--serif);color:var(--accent);font-size:1rem;display:block;margin-bottom:10px}.topic h3{font-size:1.15rem;line-height:1.35;margin-bottom:7px}.topic p{font-size:.94rem;color:var(--muted)}.order{border-top:1px solid var(--line);padding-top:62px;padding-bottom:72px}.order-layout{display:grid;grid-template-columns:1.12fr .88fr;gap:32px;align-items:start}.tariff-list{border:0;min-width:0;margin:0;padding:0;display:grid;gap:14px}.tariff-list legend{font-weight:650;margin-bottom:12px;font-size:1rem}.plan{position:relative;display:grid;grid-template-columns:auto 1fr auto;align-items:start;gap:14px;padding:23px;border:1px solid var(--line);background:var(--white);cursor:pointer;border-radius:4px;transition:border-color .15s,background .15s}.plan:hover{border-color:var(--accent)}.plan:has(input:checked){border:2px solid var(--accent);padding:22px;background:#f0f3eb}.plan input{accent-color:var(--accent);width:20px;height:20px;margin-top:4px}.plan .plan-title{display:block;font-family:var(--serif);font-size:1.45rem;font-weight:normal;margin-bottom:4px;line-height:1.2}.plan .desc{font-size:.88rem;color:var(--muted);line-height:1.5}.plan .price{text-align:right;font-size:1.1rem;line-height:1.2;font-weight:700;white-space:nowrap}.price small{display:block;font-size:.7rem;font-weight:400;color:var(--muted);margin-top:5px}.demo-only{font-size:.79rem;line-height:1.5;color:var(--muted);padding:0 2px}.checkout{background:var(--white);border:1px solid var(--line);padding:27px;min-width:0;border-radius:4px}.checkout h3{font-family:var(--serif);font-size:1.7rem;font-weight:normal;margin:0 0 19px;line-height:1.15}.summary{display:flex;justify-content:space-between;align-items:start;gap:16px;border-top:1px solid var(--line);border-bottom:1px solid var(--line);padding:16px 0;margin-bottom:18px}.summary-name{font-weight:650}.summary-detail{font-size:.81rem;color:var(--muted);line-height:1.5;margin-top:4px}.summary-price{text-align:right;font-weight:700;white-space:nowrap;color:var(--accent)}.agreements{display:grid;gap:12px}.check{display:flex;align-items:flex-start;gap:10px;font-size:.86rem;line-height:1.5;cursor:pointer}.check input{width:19px;height:19px;margin:2px 0 0;flex-shrink:0;accent-color:var(--accent)}details{font-size:.78rem;color:var(--muted);margin-top:9px;padding-left:29px}summary{cursor:pointer;color:var(--accent);text-decoration:underline;text-underline-offset:3px;min-height:30px}details p{margin:0 0 4px;line-height:1.5}.checkout .cta{width:100%;margin-top:20px;justify-content:center;text-align:center}.hint{font-size:.76rem;line-height:1.5;color:var(--muted);margin-top:10px}.confirmation{margin-top:16px;background:var(--light);border:1px solid var(--accent);padding:14px;color:#294a2e;font-size:.88rem;line-height:1.5}.confirmation strong{display:block;margin-bottom:4px}.confirmation[hidden]{display:none}.footer{border-top:1px solid var(--line);padding:24px 0 40px;display:flex;justify-content:space-between;gap:24px;color:var(--muted);font-size:.75rem}.footer strong{color:var(--ink);font-weight:600}.skip{position:absolute;left:8px;top:-100px;background:white;padding:10px;z-index:5}.skip:focus{top:8px}
+@media(max-width:850px){.wrap{padding:0 24px}.hero{gap:28px}.editorial{min-height:320px}.order-layout{gap:20px}.plan{grid-template-columns:auto 1fr;gap:8px 12px}.plan .price{grid-column:2;text-align:left}.plan .price small{display:inline;margin-left:5px}.section-intro{align-items:start;flex-direction:column;gap:12px}.checkout{padding:22px}}
+@media(max-width:620px){.wrap{padding:0 20px}.topline{font-size:.69rem;line-height:1.45;padding:8px 12px}.site-header{padding:17px 0;gap:12px}.signature span{font-size:.65rem}.nav{gap:0}.nav a:not(.nav-cta){display:none}.nav .nav-cta{font-size:.82rem}.hero{grid-template-columns:1fr;padding:44px 0 38px;gap:32px}.hero h1{font-size:clamp(2.85rem,12vw,4.3rem);margin:13px 0 19px}.lede{margin-bottom:22px}.cta{width:100%;gap:16px}.editorial{min-height:255px;padding:20px}.editorial .word{font-size:clamp(4rem,16vw,6rem);margin:12px 0 16px}.editorial .soundwave{height:45px}.soundwave i{max-height:42px}.editorial-footer{font-size:.7rem}.editorial-footer strong{font-size:1.08rem}section,.order{padding:42px 0}.section-intro{margin-bottom:25px}.topics{grid-template-columns:1fr}.topic,.topic:first-child,.topic:last-child{min-height:auto;padding:20px 0}.topic+.topic{border-left:0;border-top:1px solid var(--line)}.topic .num{margin-bottom:4px}.order-layout{grid-template-columns:1fr;gap:20px}.plan{padding:18px}.plan:has(input:checked){padding:17px}.checkout{padding:20px}.footer{flex-direction:column;gap:8px;padding:21px 0 28px}.check{min-height:38px}.plan .price{font-size:1.07rem}}
+@media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}*{transition:none!important}}
+</style>
+</head>
+<body>
+<a class="skip" href="#main">Перейти к содержанию</a>
+<div class="topline">Демонстрационный прототип · содержание, тарифы и документы условные</div>
+<div class="wrap">
+<header class="site-header">
+<a class="signature" href="#main" aria-label="Елена, на главную">Елена<span>Речь · журналистика · медиа</span></a>
+<nav class="nav" aria-label="Навигация по странице"><a href="#practice">О практике</a><a href="#formats" class="nav-cta">Выбрать формат <span aria-hidden="true">↗</span></a></nav>
+</header>
+<main id="main">
+<section class="hero" aria-labelledby="hero-title">
+<div>
+<p class="eyebrow">Техника речи</p>
+<h1 id="hero-title">Говорить <em>точнее.</em><br>Звучать собой.</h1>
+<p class="lede">Практика для тех, кому важно ясно формулировать мысли, чувствовать голос и уверенно говорить перед камерой или аудиторией.</p>
+<a class="cta" href="#formats">Посмотреть форматы <span aria-hidden="true">↓</span></a>
+<p class="hero-note">Пример информационной страницы и пути к покупке.</p>
+</div>
+<div class="editorial" aria-hidden="true">
+<div class="number">01 / ГОЛОС</div>
+<div><div class="soundwave"><i style="--h:16px"></i><i style="--h:26px"></i><i style="--h:39px"></i><i style="--h:23px"></i><i style="--h:48px"></i><i style="--h:60px"></i><i style="--h:33px"></i><i style="--h:16px"></i><i style="--h:42px"></i><i style="--h:53px"></i><i style="--h:28px"></i><i style="--h:13px"></i><i style="--h:31px"></i><i style="--h:45px"></i><i style="--h:21px"></i><i style="--h:10px"></i></div><div class="word">Речь.</div></div>
+<div class="editorial-footer"><strong>Мысль. Голос.<br>Выразительность.</strong><span>Техника речи<br>01 / 03</span></div>
+</div>
+</section>
+<section id="practice" aria-labelledby="practice-title">
+<div class="section-intro"><div><p class="eyebrow">Предмет занятий</p><h2 id="practice-title">Что можно изучать</h2></div><p>Три возможных направления практики. Точный состав программы согласуется с автором.</p></div>
+<div class="topics">
+<article class="topic"><span class="num">01</span><h3>Голос и дыхание</h3><p>Опора, темп, паузы и внимание к собственному звучанию.</p></article>
+<article class="topic"><span class="num">02</span><h3>Дикция и ясность</h3><p>Артикуляция, акценты и чёткое произнесение слов.</p></article>
+<article class="topic"><span class="num">03</span><h3>Речь в кадре</h3><p>Как собрать мысль и произнести её перед камерой или слушателями.</p></article>
+</div>
+</section>
+<section id="formats" class="order" aria-labelledby="format-title">
+<div class="section-intro"><div><p class="eyebrow">Форматы занятий</p><h2 id="format-title">Выберите свой старт</h2></div><p>Два примера карточек тарифа. Названия, состав и демонстрационные суммы не являются действующим предложением Елены.</p></div>
+<div class="order-layout">
+<fieldset class="tariff-list">
+<legend>Выберите один вариант</legend>
+<label class="plan"><input type="radio" name="tariff" value="intro"><span><span class="plan-title">Первый шаг</span><span class="desc">Знакомство с основами: голос, дыхание и дикция.</span></span><span class="price">1 000<small>условных ед.</small></span></label>
+<label class="plan"><input type="radio" name="tariff" value="practice"><span><span class="plan-title">Практика речи</span><span class="desc">Основы плюс задания на темп, паузы и речь перед камерой.</span></span><span class="price">2 500<small>условных ед.</small></span></label>
+<p class="demo-only">Примерные тарифы показаны только для демонстрации интерфейса. Это не цены и не программа автора.</p>
+</fieldset>
+<aside class="checkout" aria-labelledby="checkout-title">
+<h3 id="checkout-title">Ваш выбор</h3>
+<div class="summary" aria-live="polite" aria-atomic="true"><div><div id="selected-name" class="summary-name">Тариф не выбран</div><div id="selected-detail" class="summary-detail">Выберите один из вариантов слева или выше.</div></div><div id="selected-price" class="summary-price">—</div></div>
+<div class="agreements">
+<div><label class="check"><input type="checkbox" id="terms"><span>Я ознакомился(-ась) с примером условий участия.</span></label><details><summary>Посмотреть макет условий</summary><p>Здесь появятся согласованные условия обучения, сроки, порядок отмены и возврата. Сейчас это демонстрационный блок без юридической силы.</p></details></div>
+<div><label class="check"><input type="checkbox" id="consent"><span>Я ознакомился(-ась) с макетом согласия на обработку данных.</span></label><details><summary>Посмотреть макет согласия</summary><p>В реальном проекте здесь размещается утверждённый текст согласия. В этом прототипе данные не запрашиваются, не собираются и не передаются.</p></details></div>
+</div>
+<button class="cta" id="pay" type="button" disabled aria-describedby="pay-hint">Перейти к демо-оплате <span aria-hidden="true">→</span></button>
+<p id="pay-hint" class="hint" aria-live="polite">Выберите тариф и отметьте оба пункта. Реальных списаний не будет.</p>
+<div id="confirmation" class="confirmation" role="status" aria-live="polite" hidden tabindex="-1"></div>
+</aside>
+</div>
+</section>
+</main>
+<footer class="footer"><div><strong>Елена</strong> · Техника речи</div><div>Персональная демо-концепция. Реальные тексты, документы и оплата подключаются после согласования.</div></footer>
+</div>
+<script>
+'use strict';
+const plans={intro:{name:'Первый шаг',detail:'Голос, дыхание и дикция.',price:'1 000 усл. ед.'},practice:{name:'Практика речи',detail:'Основы, темп, паузы и речь в кадре.',price:'2 500 усл. ед.'}};
+const radios=[...document.querySelectorAll('input[name="tariff"]')],terms=document.getElementById('terms'),consent=document.getElementById('consent'),pay=document.getElementById('pay'),hint=document.getElementById('pay-hint'),confirmation=document.getElementById('confirmation');
+let selected=null,completed=false;
+function sync(){const p=plans[selected];document.getElementById('selected-name').textContent=p?p.name:'Тариф не выбран';document.getElementById('selected-detail').textContent=p?p.detail:'Выберите один из вариантов слева или выше.';document.getElementById('selected-price').textContent=p?p.price:'—';const ready=Boolean(p&&terms.checked&&consent.checked);pay.disabled=!ready||completed;hint.textContent=completed?'Симуляция завершена. Чтобы повторить, измените выбор или отметки.':ready?'Можно пройти демонстрацию. Никаких реальных списаний.':'Выберите тариф и отметьте оба пункта. Реальных списаний не будет.';}
+function clearResult(){completed=false;confirmation.hidden=true;confirmation.replaceChildren();}
+radios.forEach(r=>r.addEventListener('change',()=>{selected=r.value;terms.checked=false;consent.checked=false;clearResult();sync();}));
+[terms,consent].forEach(box=>box.addEventListener('change',()=>{clearResult();sync();}));
+pay.addEventListener('click',()=>{if(!selected||!terms.checked||!consent.checked||completed)return;completed=true;const title=document.createElement('strong');title.textContent='Демо-оплата пройдена';const paragraph=document.createElement('span');paragraph.textContent=plans[selected].name+' · '+plans[selected].price+'. Это симуляция: деньги не списаны, заказ не создан, данные не отправлены.';confirmation.replaceChildren(title,paragraph);confirmation.hidden=false;sync();confirmation.focus();});
+sync();
+</script>
+</body>
+</html>
